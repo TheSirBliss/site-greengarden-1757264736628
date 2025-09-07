@@ -1,7 +1,7 @@
 import { useRouter } from 'next/router';
 import Head from 'next/head';
 import Link from 'next/link';
-import Footer from '../../components/Footer';
+import Footer from '../../../components/Footer';
 
 // Sample blog post data (replace with your data fetching mechanism)
 const blogPosts = {
